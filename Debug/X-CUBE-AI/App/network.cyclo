@@ -1,0 +1,13 @@
+../X-CUBE-AI/App/network.c:574:9:network_configure_activations	2
+../X-CUBE-AI/App/network.c:621:9:network_configure_weights	2
+../X-CUBE-AI/App/network.c:672:9:ai_network_get_info	4
+../X-CUBE-AI/App/network.c:719:9:ai_network_get_report	4
+../X-CUBE-AI/App/network.c:766:10:ai_network_get_error	1
+../X-CUBE-AI/App/network.c:773:10:ai_network_create	1
+../X-CUBE-AI/App/network.c:784:10:ai_network_create_and_init	8
+../X-CUBE-AI/App/network.c:819:12:ai_network_inputs_get	2
+../X-CUBE-AI/App/network.c:830:12:ai_network_outputs_get	2
+../X-CUBE-AI/App/network.c:841:11:ai_network_destroy	1
+../X-CUBE-AI/App/network.c:848:9:ai_network_init	2
+../X-CUBE-AI/App/network.c:865:8:ai_network_run	1
+../X-CUBE-AI/App/network.c:873:8:ai_network_forward	1
